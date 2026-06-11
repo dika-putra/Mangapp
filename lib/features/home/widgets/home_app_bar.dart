@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mangapp/features/about/about_page.dart';
 
 class HomeAppBar extends StatelessWidget {
   const HomeAppBar({Key? key}) : super(key: key);
@@ -25,6 +26,19 @@ class HomeAppBar extends StatelessWidget {
           onPressed: () {},
           icon: const Icon(
             Icons.notifications_outlined,
+          ),
+        ),
+        IconButton(
+          onPressed: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (context) => const AboutPage(),
+              ),
+            );
+          },
+          icon: const Icon(
+            Icons.person_outline,
           ),
         ),
       ],
